@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T11:45:15.559Z",
+  "generatedAt": "2026-11-29T11:57:04.644Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -628,7 +628,7 @@
       "full_name": "flejz/hass-cyberpunk-2077-theme",
       "default_branch": "master",
       "license": null,
-      "stars": 73,
+      "stars": 74,
       "pushed_at": "2026-05-05T14:07:19Z",
       "files": [
         {
@@ -2030,7 +2030,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 29,
-      "pushed_at": "2026-11-28T11:36:07Z",
+      "pushed_at": "2026-11-29T11:37:51Z",
       "files": [
         {
           "path": "themes/liquid_glass.yaml",
@@ -2100,8 +2100,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 612,
-      "pushed_at": "2026-11-28T03:09:33Z",
+      "stars": 613,
+      "pushed_at": "2026-11-29T01:55:07Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2254,7 +2254,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1084,
+      "stars": 1083,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
