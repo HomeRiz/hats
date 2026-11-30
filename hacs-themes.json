@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T11:57:04.644Z",
+  "generatedAt": "2026-11-30T13:40:58.801Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -119,7 +119,7 @@
       "default_branch": "main",
       "license": "Apache-2.0",
       "stars": 2,
-      "pushed_at": "2026-11-01T15:41:47Z",
+      "pushed_at": "2026-11-30T03:46:11Z",
       "files": [
         {
           "path": "themes/azentrius.yaml",
@@ -250,7 +250,7 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 520,
+      "stars": 521,
       "pushed_at": "2026-11-24T01:45:12Z",
       "files": [
         {
@@ -1617,7 +1617,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 449,
+      "stars": 450,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -1762,7 +1762,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 4,
-      "pushed_at": "2026-11-14T02:57:14Z",
+      "pushed_at": "2026-11-29T19:22:29Z",
       "files": [
         {
           "path": "themes/very_dark_black_ha_theme.yaml",
@@ -2101,7 +2101,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 613,
-      "pushed_at": "2026-11-29T01:55:07Z",
+      "pushed_at": "2026-11-30T02:31:46Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
