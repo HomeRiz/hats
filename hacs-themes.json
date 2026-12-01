@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T13:40:58.801Z",
+  "generatedAt": "2026-12-01T21:04:58.694Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -1202,7 +1202,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 20,
-      "pushed_at": "2026-11-09T14:50:56Z",
+      "pushed_at": "2026-12-01T15:49:58Z",
       "files": [
         {
           "path": "themes/lumina.yaml",
@@ -1290,9 +1290,9 @@
     {
       "full_name": "Madelena/Metrology-for-Hass",
       "default_branch": "main",
-      "license": null,
-      "stars": 690,
-      "pushed_at": "2024-05-06T02:54:40Z",
+      "license": "GPL-3.0",
+      "stars": 691,
+      "pushed_at": "2026-11-30T16:07:08Z",
       "files": [
         {
           "path": "themes/metro.yaml",
@@ -1602,7 +1602,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 487,
+      "stars": 489,
       "pushed_at": "2026-11-03T03:52:22Z",
       "files": [
         {
@@ -1617,7 +1617,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 450,
+      "stars": 451,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -1908,7 +1908,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 3,
-      "pushed_at": "2026-11-14T21:05:43Z",
+      "pushed_at": "2026-12-01T09:30:45Z",
       "files": [
         {
           "path": "themes/console-crt.yaml",
@@ -2029,7 +2029,7 @@
       "full_name": "studio-prisma/homeassistant-theme-liquid-glass",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 29,
+      "stars": 30,
       "pushed_at": "2026-11-29T11:37:51Z",
       "files": [
         {
@@ -2101,7 +2101,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 613,
-      "pushed_at": "2026-11-30T02:31:46Z",
+      "pushed_at": "2026-12-01T10:27:58Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2141,7 +2141,7 @@
       "full_name": "TilmanGriesel/graphite",
       "default_branch": "113-all-versions-after-252-break-mushroom-title-card-font-size",
       "license": "MIT",
-      "stars": 481,
+      "stars": 482,
       "pushed_at": "2026-06-08T19:35:46Z",
       "files": [
         {
@@ -2254,7 +2254,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1083,
+      "stars": 1084,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
