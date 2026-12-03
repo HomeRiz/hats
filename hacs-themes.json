@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T21:04:58.694Z",
+  "generatedAt": "2026-12-03T02:16:57.842Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -52,7 +52,7 @@
       "full_name": "aFFekopp/dark_teal",
       "default_branch": "master",
       "license": null,
-      "stars": 31,
+      "stars": 32,
       "pushed_at": "2022-03-15T09:06:42Z",
       "files": [
         {
@@ -163,7 +163,7 @@
       "full_name": "basnijholt/lovelace-ios-themes",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 890,
+      "stars": 891,
       "pushed_at": "2026-07-21T05:47:07Z",
       "files": [
         {
@@ -272,7 +272,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 0,
-      "pushed_at": "2026-09-16T16:07:35Z",
+      "pushed_at": "2026-12-02T18:51:58Z",
       "files": [
         {
           "path": "themes/catthode.yaml",
@@ -1095,7 +1095,7 @@
       "full_name": "JuanMTech/google-theme",
       "default_branch": "main",
       "license": null,
-      "stars": 152,
+      "stars": 153,
       "pushed_at": "2024-01-23T15:01:38Z",
       "files": [
         {
@@ -1374,7 +1374,7 @@
       "full_name": "mikosoft83/hass-windows10-themes",
       "default_branch": "master",
       "license": null,
-      "stars": 13,
+      "stars": 14,
       "pushed_at": "2026-06-29T19:43:59Z",
       "files": [
         {
@@ -1603,7 +1603,7 @@
       "default_branch": "main",
       "license": "Apache-2.0",
       "stars": 489,
-      "pushed_at": "2026-11-03T03:52:22Z",
+      "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
           "path": "themes/material_you.yaml",
@@ -2085,7 +2085,7 @@
       "full_name": "tgcowell/waves",
       "default_branch": "master",
       "license": null,
-      "stars": 109,
+      "stars": 110,
       "pushed_at": "2023-03-26T08:21:03Z",
       "files": [
         {
@@ -2101,7 +2101,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 613,
-      "pushed_at": "2026-12-01T10:27:58Z",
+      "pushed_at": "2026-12-02T16:37:51Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
