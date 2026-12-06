@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T11:57:52.629Z",
+  "generatedAt": "2026-12-06T11:54:47.052Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -205,7 +205,7 @@
       "full_name": "bbbenji/synthwave-hass",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 207,
+      "stars": 208,
       "pushed_at": "2026-10-05T07:14:05Z",
       "files": [
         {
@@ -250,7 +250,7 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 521,
+      "stars": 522,
       "pushed_at": "2026-12-03T03:03:24Z",
       "files": [
         {
@@ -1231,7 +1231,7 @@
       "full_name": "KTibow/lovelace-soft-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 52,
+      "stars": 53,
       "pushed_at": "2024-01-07T01:57:21Z",
       "files": [
         {
@@ -1602,7 +1602,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 489,
+      "stars": 490,
       "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
@@ -1953,7 +1953,7 @@
       "full_name": "skynet01/homeassistant-macos-system7-theme",
       "default_branch": "main",
       "license": "GPL-3.0",
-      "stars": 4,
+      "stars": 5,
       "pushed_at": "2026-11-12T19:07:31Z",
       "files": [
         {
@@ -2101,7 +2101,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 615,
-      "pushed_at": "2026-12-05T02:48:32Z",
+      "pushed_at": "2026-12-06T02:09:53Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2346,7 +2346,7 @@
       "full_name": "wsclx/clear-sky-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1,
+      "stars": 2,
       "pushed_at": "2026-11-25T19:11:06Z",
       "files": [
         {
