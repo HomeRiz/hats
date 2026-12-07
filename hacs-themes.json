@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T11:54:47.052Z",
+  "generatedAt": "2026-12-07T13:25:51.610Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -1602,7 +1602,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 490,
+      "stars": 491,
       "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
@@ -1762,7 +1762,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 4,
-      "pushed_at": "2026-11-29T19:22:29Z",
+      "pushed_at": "2026-12-06T19:21:49Z",
       "files": [
         {
           "path": "themes/very_dark_black_ha_theme.yaml",
@@ -1924,7 +1924,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 0,
-      "pushed_at": "2026-11-17T18:38:02Z",
+      "pushed_at": "2026-12-06T15:46:46Z",
       "files": [
         {
           "path": "themes/dark_orange.yaml",
@@ -2100,8 +2100,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 615,
-      "pushed_at": "2026-12-06T02:09:53Z",
+      "stars": 617,
+      "pushed_at": "2026-12-07T02:20:25Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2403,7 +2403,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 1,
-      "pushed_at": "2026-06-23T02:18:39Z",
+      "pushed_at": "2026-12-07T00:53:26Z",
       "files": [
         {
           "path": "themes/yeelight.yaml",
