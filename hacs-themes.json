@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T13:25:51.610Z",
+  "generatedAt": "2026-12-08T14:26:50.892Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -133,7 +133,7 @@
       "full_name": "basnijholt/lovelace-ios-dark-mode-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 493,
+      "stars": 494,
       "pushed_at": "2022-11-03T15:53:32Z",
       "files": [
         {
@@ -163,7 +163,7 @@
       "full_name": "basnijholt/lovelace-ios-themes",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 892,
+      "stars": 893,
       "pushed_at": "2026-07-21T05:47:07Z",
       "files": [
         {
@@ -250,8 +250,8 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 522,
-      "pushed_at": "2026-12-03T03:03:24Z",
+      "stars": 521,
+      "pushed_at": "2026-12-07T21:55:36Z",
       "files": [
         {
           "path": "themes/catppuccin.yaml",
@@ -628,7 +628,7 @@
       "full_name": "flejz/hass-cyberpunk-2077-theme",
       "default_branch": "master",
       "license": null,
-      "stars": 74,
+      "stars": 73,
       "pushed_at": "2026-05-05T14:07:19Z",
       "files": [
         {
@@ -1617,7 +1617,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 453,
+      "stars": 454,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -1712,7 +1712,7 @@
       "full_name": "piitaya/lovelace-mushroom-themes",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 313,
+      "stars": 314,
       "pushed_at": "2025-09-26T14:14:39Z",
       "files": [
         {
@@ -2100,8 +2100,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 617,
-      "pushed_at": "2026-12-07T02:20:25Z",
+      "stars": 619,
+      "pushed_at": "2026-12-08T07:01:09Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2254,7 +2254,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1086,
+      "stars": 1087,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
