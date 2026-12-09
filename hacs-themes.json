@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T14:26:50.892Z",
+  "generatedAt": "2026-12-09T16:44:03.907Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -1276,7 +1276,7 @@
       "full_name": "luigi-regolo/Edera",
       "default_branch": "main",
       "license": "GPL-3.0",
-      "stars": 7,
+      "stars": 6,
       "pushed_at": "2026-11-25T18:28:13Z",
       "files": [
         {
@@ -2101,7 +2101,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 619,
-      "pushed_at": "2026-12-08T07:01:09Z",
+      "pushed_at": "2026-12-09T05:23:24Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2254,7 +2254,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1087,
+      "stars": 1089,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
