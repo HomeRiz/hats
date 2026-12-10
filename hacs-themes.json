@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T16:44:03.907Z",
+  "generatedAt": "2026-12-10T18:11:15.811Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -163,7 +163,7 @@
       "full_name": "basnijholt/lovelace-ios-themes",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 893,
+      "stars": 894,
       "pushed_at": "2026-07-21T05:47:07Z",
       "files": [
         {
@@ -1617,7 +1617,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 454,
+      "stars": 455,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -1712,7 +1712,7 @@
       "full_name": "piitaya/lovelace-mushroom-themes",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 314,
+      "stars": 315,
       "pushed_at": "2025-09-26T14:14:39Z",
       "files": [
         {
@@ -1938,7 +1938,7 @@
       "full_name": "seangreen2/slate_theme",
       "default_branch": "master",
       "license": null,
-      "stars": 142,
+      "stars": 141,
       "pushed_at": "2026-09-25T17:23:19Z",
       "files": [
         {
@@ -2101,7 +2101,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 619,
-      "pushed_at": "2026-12-09T05:23:24Z",
+      "pushed_at": "2026-12-10T09:15:58Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2254,7 +2254,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1089,
+      "stars": 1090,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
