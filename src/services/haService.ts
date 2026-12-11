@@ -56,6 +56,7 @@ export interface FixConfigResult {
 }
 
 export interface ApplyThemeResult {
+  themeName?: string;
   success: boolean;
   message: string;
   filePath?: string;
@@ -166,6 +167,7 @@ export async function applyThemeDirectlyToHa(sourceTheme: ThemeConfig): Promise<
         message: data.message || `Theme '${theme.name}' installed and reloaded in Home Assistant!`,
         filePath: data.filePath,
         reloaded: data.reloaded,
+        themeName: validateAndSanitizeTheme(theme).sanitizedTheme.name,
       };
     } else {
       const errorData = await res.json();

@@ -34,6 +34,8 @@ import {
   deleteHaTheme, 
   reloadHomeAssistantThemes 
 } from '../../services/haService';
+import { activateThemeInHa } from '../../services/haFrontend';
+import { ACTIVATE_MESSAGES } from '../../services/activateMessages';
 
 interface ThemeGalleryProps {
   themes: ThemeConfig[];
@@ -80,6 +82,7 @@ export const ThemeGallery: React.FC<ThemeGalleryProps> = ({
   const [selectedThemeIds, setSelectedThemeIds] = useState<Set<string>>(new Set());
   const [isBatchInstalling, setIsBatchInstalling] = useState(false);
   const [batchInstallStatus, setBatchInstallStatus] = useState<string | null>(null);
+  const [activateNotice, setActivateNotice] = useState<string | null>(null);
   const [isExportingSelected, setIsExportingSelected] = useState(false);
 
   const [contextMenu, setContextMenu] = useState<{
@@ -167,6 +170,11 @@ export const ThemeGallery: React.FC<ThemeGalleryProps> = ({
     } catch (e) {
       console.warn('Failed to uninstall theme from HA:', e);
     }
+  };
+
+  const handleActivateTheme = async (theme: ThemeConfig) => {
+    const outcome = await activateThemeInHa(theme.name);
+    setActivateNotice(`${theme.name}: ${ACTIVATE_MESSAGES[outcome]}`);
   };
 
   const handleApplySingleTheme = async (theme: ThemeConfig) => {
@@ -599,6 +607,20 @@ export const ThemeGallery: React.FC<ThemeGalleryProps> = ({
 
                       {theme.isInstalled && !standalone && (
                         <button
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleActivateTheme(theme);
+                          }}
+                          title="Apply this theme in Home Assistant"
+                          aria-label={`Apply ${theme.name}`}
+                          className="p-1.5 rounded-lg hover:bg-emerald-500/20 text-slate-400 hover:text-emerald-400 transition-colors"
+                        >
+                          <Zap className="w-3.5 h-3.5" />
+                        </button>
+                      )}
+
+                      {theme.isInstalled && !standalone && (
+                        <button
                           onClick={async (e) => {
                             e.stopPropagation();
                             if (window.confirm(`Uninstall "${theme.name}" from Home Assistant /config/themes?`)) {
@@ -714,6 +736,17 @@ export const ThemeGallery: React.FC<ThemeGalleryProps> = ({
         </div>
       )}
 
+      {activateNotice && (
+        <button
+          type="button"
+          role="status"
+          onClick={() => setActivateNotice(null)}
+          className="fixed bottom-32 left-1/2 -translate-x-1/2 z-[70] px-5 py-2.5 rounded-xl bg-slate-900/95 border border-emerald-500/60 text-emerald-100 text-xs font-bold shadow-2xl backdrop-blur-md"
+        >
+          {activateNotice}
+        </button>
+      )}
+
       {batchInstallStatus && (
         <div className="fixed bottom-20 left-1/2 -translate-x-1/2 z-[70] px-5 py-2.5 rounded-xl bg-emerald-900/95 border border-emerald-500/60 text-emerald-100 text-xs font-bold shadow-2xl backdrop-blur-md flex items-center gap-2 animate-fade-in">
           <CheckCircle2 className="w-4 h-4 text-emerald-300" />
@@ -769,6 +802,20 @@ export const ThemeGallery: React.FC<ThemeGalleryProps> = ({
           </button>
           )}
 
+          {contextMenu.theme.isInstalled && !standalone && (
+            <button
+              onClick={async () => {
+                const target = contextMenu.theme;
+                setContextMenu(null);
+                await handleActivateTheme(target);
+              }}
+              className="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-emerald-300 hover:bg-emerald-950/50 text-left transition-colors font-medium"
+            >
+              <Zap className="w-3.5 h-3.5 text-emerald-400" />
+              <span>Apply theme now</span>
+            </button>
+          )}
+
           <button
             onClick={async () => {
               const target = contextMenu.theme;
@@ -778,7 +825,7 @@ export const ThemeGallery: React.FC<ThemeGalleryProps> = ({
             className="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 text-left transition-colors font-medium"
           >
             {standalone ? <Download className="w-3.5 h-3.5 text-blue-400" /> : <Zap className="w-3.5 h-3.5 text-amber-400" />}
-            <span>{standalone ? 'Download' : contextMenu.theme.isInstalled ? 'Apply / Save to HA' : 'Install Directly to HA'}</span>
+            <span>{standalone ? 'Download' : contextMenu.theme.isInstalled ? 'Save to HA' : 'Install Directly to HA'}</span>
           </button>
 
           {contextMenu.theme.isInstalled && !standalone && (
