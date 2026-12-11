@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach } from 'vitest';
-import { Connection, createConnection, getStates, subscribeEntities } from 'home-assistant-js-websocket';
+import { Connection, createConnection, getStates, subscribeEntityStates } from 'home-assistant-js-websocket';
 import { MockHassStore } from './store';
 import { DEMO_ENTITIES } from './demoEntities';
 import { createFakeHaSocket } from './fakeHaSocket';
@@ -34,11 +34,11 @@ describe('createFakeHaSocket', () => {
     conn.close();
   });
 
-  it('delivers state changes to a real subscribeEntities subscription', async () => {
+  it('delivers state changes to a real subscribeEntityStates subscription', async () => {
     const store = new MockHassStore(DEMO_ENTITIES);
     const conn = await connectToFakeSocket(store);
     let latest: Record<string, unknown> = {};
-    subscribeEntities(conn, (entities) => {
+    subscribeEntityStates(conn, (entities) => {
       latest = entities;
     });
     await new Promise((r) => setTimeout(r, 10));
@@ -62,7 +62,7 @@ describe('createFakeHaSocket - concurrent subscriptions', () => {
     const store = new MockHassStore(DEMO_ENTITIES);
     const conn = await connectToFakeSocket(store);
     let latest: Record<string, any> = {};
-    subscribeEntities(conn, (entities) => {
+    subscribeEntityStates(conn, (entities) => {
       latest = entities;
     });
     await new Promise((r) => setTimeout(r, 10));
