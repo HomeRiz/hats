@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T18:11:15.811Z",
+  "generatedAt": "2026-12-11T19:34:17.095Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -79,6 +79,51 @@
       ]
     },
     {
+      "full_name": "AmoebeLabs/HA-Theme_M3-04-Magenta",
+      "default_branch": "master",
+      "license": "MIT",
+      "stars": 2,
+      "pushed_at": "2022-06-15T07:59:38Z",
+      "files": [
+        {
+          "path": "themes/m3-04-magenta.yaml",
+          "themes": [
+            "M3-04-Magenta"
+          ]
+        }
+      ]
+    },
+    {
+      "full_name": "AmoebeLabs/HA-Theme_M3-07-DarkOliveGreen",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 3,
+      "pushed_at": "2022-06-15T07:56:39Z",
+      "files": [
+        {
+          "path": "themes/m3-07-darkolivegreen.yaml",
+          "themes": [
+            "M3-07-DarkOliveGreen"
+          ]
+        }
+      ]
+    },
+    {
+      "full_name": "AmoebeLabs/HA-Theme_M3-C11-Purple",
+      "default_branch": "master",
+      "license": "MIT",
+      "stars": 1,
+      "pushed_at": "2022-06-15T07:58:53Z",
+      "files": [
+        {
+          "path": "themes/m3-c11-purple.yaml",
+          "themes": [
+            "M3-C11-Purple"
+          ]
+        }
+      ]
+    },
+    {
       "full_name": "andrikos1325/aurum-hud",
       "default_branch": "main",
       "license": "MIT",
@@ -125,6 +170,21 @@
           "path": "themes/azentrius.yaml",
           "themes": [
             "Azentrius"
+          ]
+        }
+      ]
+    },
+    {
+      "full_name": "Banditen01/vintage_theme",
+      "default_branch": "master",
+      "license": null,
+      "stars": 8,
+      "pushed_at": "2026-09-05T18:59:14Z",
+      "files": [
+        {
+          "path": "themes/vintage.yaml",
+          "themes": [
+            "vintage-classic-modern"
           ]
         }
       ]
@@ -251,7 +311,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 521,
-      "pushed_at": "2026-12-07T21:55:36Z",
+      "pushed_at": "2026-12-11T01:43:06Z",
       "files": [
         {
           "path": "themes/catppuccin.yaml",
@@ -1026,7 +1086,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 1,
-      "pushed_at": "2026-12-04T19:07:21Z",
+      "pushed_at": "2026-12-10T20:07:54Z",
       "files": [
         {
           "path": "themes/kemmer_theme.yaml",
@@ -1938,7 +1998,7 @@
       "full_name": "seangreen2/slate_theme",
       "default_branch": "master",
       "license": null,
-      "stars": 141,
+      "stars": 142,
       "pushed_at": "2026-09-25T17:23:19Z",
       "files": [
         {
@@ -2100,8 +2160,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 619,
-      "pushed_at": "2026-12-10T09:15:58Z",
+      "stars": 621,
+      "pushed_at": "2026-12-11T10:48:29Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2254,7 +2314,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1090,
+      "stars": 1092,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2426,22 +2486,6 @@
     },
     {
       "repo": "aFFekopp/noctis",
-      "reason": "no valid theme files"
-    },
-    {
-      "repo": "Banditen01/vintage_theme",
-      "reason": "no valid theme files"
-    },
-    {
-      "repo": "AmoebeLabs/HA-Theme_M3-07-DarkOliveGreen",
-      "reason": "no valid theme files"
-    },
-    {
-      "repo": "AmoebeLabs/HA-Theme_M3-04-Magenta",
-      "reason": "no valid theme files"
-    },
-    {
-      "repo": "AmoebeLabs/HA-Theme_M3-C11-Purple",
       "reason": "no valid theme files"
     },
     {
