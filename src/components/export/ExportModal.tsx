@@ -22,6 +22,8 @@ import {
   reloadHomeAssistantThemes, 
   restartHomeAssistant 
 } from '../../services/haService';
+import { activateThemeInHa } from '../../services/haFrontend';
+import { ActivateButton } from '../common/ActivateButton';
 import { copyText } from '../../utils/copyText';
 import { downloadFile } from '../../utils/download';
 import { buildThemeBundle } from '../../services/themeBundle';
@@ -53,6 +55,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
     isNewTheme: boolean;
     message: string;
     filePath?: string;
+    themeName?: string;
   } | null>(null);
 
   const [isReloadingThemes, setIsReloadingThemes] = useState(false);
@@ -112,6 +115,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
         isNewTheme: wasNew,
         message: res.message,
         filePath: res.filePath,
+        themeName: res.themeName,
       });
       if (onThemeSaved) {
         onThemeSaved({ ...theme, isInstalled: true });
@@ -198,7 +202,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex items-center gap-2 text-emerald-400 font-bold text-sm">
                     <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />
-                    <span>Theme Installed! Now Apply it in Home Assistant</span>
+                    <span>Theme Installed!</span>
                   </div>
                   <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-emerald-900/80 text-emerald-200 border border-emerald-600/40">
                     New Theme
@@ -206,7 +210,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 </div>
 
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Home Assistant themes are activated per-user in your <strong>User Profile</strong> or dashboard view settings.
+                  Apply it now for your own user, or pick it later in your <strong>User Profile</strong>.
                 </p>
 
                 <div className="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 text-xs">
@@ -224,12 +228,13 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 </div>
 
                 <div className="flex flex-wrap items-center gap-2 pt-1">
+                  <ActivateButton themeName={installResult.themeName ?? theme.name} activate={activateThemeInHa} />
                   <button
                     onClick={handleOpenUserProfile}
-                    className="flex-1 flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs shadow-md shadow-emerald-500/20 transition-all"
+                    className="flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs border border-slate-700 transition-colors"
                   >
                     <User className="w-4 h-4" />
-                    <span>Open User Profile to Apply Theme</span>
+                    <span>Open User Profile</span>
                     <ExternalLink className="w-3.5 h-3.5 opacity-80" />
                   </button>
                 </div>
@@ -249,6 +254,8 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 <p className="text-xs text-slate-300 leading-relaxed">
                   Your modifications have been written to <code className="text-blue-300 bg-slate-950 px-1 py-0.5 rounded text-[11px] font-mono">/config/themes/{theme.id}.yaml</code> and themes have been automatically reloaded.
                 </p>
+
+                <ActivateButton themeName={installResult.themeName ?? theme.name} activate={activateThemeInHa} />
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
                   <button

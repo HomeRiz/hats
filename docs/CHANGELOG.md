@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-11
+
+### Added
+
+- Apply a theme from HATS itself. After installing or saving a theme press Apply theme now, or use the Apply button on any installed theme. It switches the theme for your own user and does not rewrite the theme file.
+
+### Fixed
+
+- A theme file that repeats a line, which Home Assistant accepts, is no longer left out of HATS.
+
 ## [1.3.1] - 2026-11-13
 
 ### Security
