@@ -5,7 +5,7 @@ const VAR_REF = /var\(\s*--([\w-]+)\s*(?:,\s*([^)]+))?\)/g;
 const MAX_VAR_DEPTH = 8;
 
 export function loadThemeYaml(text) {
-  return yaml.load(text, { schema: THEME_SCHEMA });
+  return yaml.load(text, { schema: THEME_SCHEMA, json: true });
 }
 
 const isSetting = (value) => typeof value === 'string' || typeof value === 'number';
