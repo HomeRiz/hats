@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-11
+
+### Changed
+
+- Updated dependencies, among them the websocket library the server uses and the icon set of the app.
+
 ## [1.4.0] - 2026-12-11
 
 ### Added
