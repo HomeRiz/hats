@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T19:34:17.095Z",
+  "generatedAt": "2026-12-12T18:13:01.800Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -1101,22 +1101,21 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 0,
-      "pushed_at": "2026-11-05T16:33:28Z",
+      "pushed_at": "2026-12-11T20:28:30Z",
       "files": [
         {
           "path": "themes/ji-engineering.yaml",
           "themes": [
             "JI Engineering",
             "JI Baltic",
-            "JI Polish",
-            "JI Tatra",
-            "JI Mazury",
             "JI Forest",
             "JI Graphite",
             "JI Copper",
             "JI Nord",
-            "JI HighVis",
-            "JI Terminal"
+            "JI Terminal",
+            "JI Khaki Field",
+            "JI Liquid HUD",
+            "JI Instrument"
           ]
         }
       ]
@@ -1662,7 +1661,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 491,
+      "stars": 493,
       "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
@@ -2160,8 +2159,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 621,
-      "pushed_at": "2026-12-11T10:48:29Z",
+      "stars": 622,
+      "pushed_at": "2026-12-12T10:54:14Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2314,7 +2313,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1092,
+      "stars": 1101,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
