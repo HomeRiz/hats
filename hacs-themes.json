@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T17:43:26.141Z",
+  "generatedAt": "2026-12-14T19:15:07.007Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -266,7 +266,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 208,
-      "pushed_at": "2026-10-05T07:14:05Z",
+      "pushed_at": "2026-12-14T08:19:12Z",
       "files": [
         {
           "path": "themes/synthwave.yaml",
@@ -310,7 +310,7 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 521,
+      "stars": 522,
       "pushed_at": "2026-12-11T01:43:06Z",
       "files": [
         {
@@ -1101,7 +1101,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 0,
-      "pushed_at": "2026-12-11T20:28:30Z",
+      "pushed_at": "2026-12-13T18:51:04Z",
       "files": [
         {
           "path": "themes/ji-engineering.yaml",
@@ -2074,7 +2074,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 31,
-      "pushed_at": "2026-11-29T11:37:51Z",
+      "pushed_at": "2026-12-14T05:13:04Z",
       "files": [
         {
           "path": "themes/liquid_glass.yaml",
@@ -2110,7 +2110,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 1,
-      "pushed_at": "2026-11-27T11:57:16Z",
+      "pushed_at": "2026-12-14T08:07:33Z",
       "files": [
         {
           "path": "themes/opal.yaml",
@@ -2145,7 +2145,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 623,
-      "pushed_at": "2026-12-13T08:59:55Z",
+      "pushed_at": "2026-12-14T11:04:47Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2298,7 +2298,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1104,
+      "stars": 1107,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2447,7 +2447,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 1,
-      "pushed_at": "2026-12-07T00:53:26Z",
+      "pushed_at": "2026-12-14T09:20:07Z",
       "files": [
         {
           "path": "themes/yeelight.yaml",
@@ -2475,6 +2475,10 @@
     {
       "repo": "silasmariusz/Bubble_Theme_2026",
       "reason": "no valid theme files"
+    },
+    {
+      "repo": "giampierobono/bober-terminal-theme",
+      "reason": "no commit in catalog"
     }
   ]
 }
