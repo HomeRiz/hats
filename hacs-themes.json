@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T23:06:21.661Z",
+  "generatedAt": "2026-12-16T14:23:36.147Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -266,7 +266,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 208,
-      "pushed_at": "2026-12-15T07:52:25Z",
+      "pushed_at": "2026-12-16T08:27:57Z",
       "files": [
         {
           "path": "themes/synthwave.yaml",
@@ -527,7 +527,7 @@
       "full_name": "dougbaptista/ha_tema_futurista",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 2,
+      "stars": 3,
       "pushed_at": "2026-11-08T10:59:01Z",
       "files": [
         {
@@ -1806,7 +1806,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 4,
-      "pushed_at": "2026-12-06T19:21:49Z",
+      "pushed_at": "2026-12-16T01:54:35Z",
       "files": [
         {
           "path": "themes/very_dark_black_ha_theme.yaml",
@@ -2145,7 +2145,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 623,
-      "pushed_at": "2026-12-15T15:18:22Z",
+      "pushed_at": "2026-12-16T09:27:34Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2298,7 +2298,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1109,
+      "stars": 1111,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2446,7 +2446,7 @@
       "full_name": "Yeelight/ha_yeelight_themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1,
+      "stars": 2,
       "pushed_at": "2026-12-15T06:04:11Z",
       "files": [
         {
