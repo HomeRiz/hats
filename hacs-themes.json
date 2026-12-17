@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T14:23:36.147Z",
+  "generatedAt": "2026-12-17T09:50:45.524Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -193,7 +193,7 @@
       "full_name": "basnijholt/lovelace-ios-dark-mode-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 494,
+      "stars": 493,
       "pushed_at": "2022-11-03T15:53:32Z",
       "files": [
         {
@@ -455,7 +455,7 @@
       "full_name": "CPetrevski/ha-nerv-magi-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 4,
+      "stars": 5,
       "pushed_at": "2026-11-12T02:38:11Z",
       "files": [
         {
@@ -1661,7 +1661,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 458,
+      "stars": 459,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -2145,7 +2145,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 623,
-      "pushed_at": "2026-12-16T09:27:34Z",
+      "pushed_at": "2026-12-17T01:43:44Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2298,7 +2298,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1111,
+      "stars": 1114,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
