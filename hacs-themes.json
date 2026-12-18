@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T09:50:45.524Z",
+  "generatedAt": "2026-12-18T09:36:32.108Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -22,7 +22,7 @@
       "full_name": "3ative/3ative-sifi-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-11-17T03:26:40Z",
       "files": [
         {
@@ -1646,7 +1646,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 494,
+      "stars": 495,
       "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
@@ -2145,7 +2145,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 623,
-      "pushed_at": "2026-12-17T01:43:44Z",
+      "pushed_at": "2026-12-18T00:18:26Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2298,7 +2298,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1114,
+      "stars": 1115,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2421,7 +2421,7 @@
       "full_name": "yakidd/NeumorphixHome",
       "default_branch": "main",
       "license": null,
-      "stars": 11,
+      "stars": 12,
       "pushed_at": "2026-09-19T09:07:55Z",
       "files": [
         {
