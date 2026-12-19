@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T09:36:32.108Z",
+  "generatedAt": "2026-12-19T09:13:24.518Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -728,6 +728,36 @@
           "path": "themes/Nuit Mediterraneenne.yaml",
           "themes": [
             "Nuit Mediterraneenne"
+          ]
+        }
+      ]
+    },
+    {
+      "full_name": "giampierobono/bober-terminal-theme",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 0,
+      "pushed_at": "2026-12-18T22:20:19Z",
+      "files": [
+        {
+          "path": "themes/bober-terminal.yaml",
+          "themes": [
+            "Bober Terminal"
+          ]
+        }
+      ]
+    },
+    {
+      "full_name": "giampierobono/boberopia-theme",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 0,
+      "pushed_at": "2026-12-18T22:20:12Z",
+      "files": [
+        {
+          "path": "themes/boberopia.yaml",
+          "themes": [
+            "Boberopia"
           ]
         }
       ]
@@ -1646,7 +1676,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 495,
+      "stars": 496,
       "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
@@ -1661,7 +1691,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 459,
+      "stars": 461,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -1806,7 +1836,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 4,
-      "pushed_at": "2026-12-16T01:54:35Z",
+      "pushed_at": "2026-12-19T01:12:56Z",
       "files": [
         {
           "path": "themes/very_dark_black_ha_theme.yaml",
@@ -2144,8 +2174,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 623,
-      "pushed_at": "2026-12-18T00:18:26Z",
+      "stars": 625,
+      "pushed_at": "2026-12-19T00:10:52Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2481,15 +2511,11 @@
       "reason": "no commit in catalog"
     },
     {
-      "repo": "giampierobono/bober-terminal-theme",
-      "reason": "no commit in catalog"
-    },
-    {
-      "repo": "giampierobono/boberopia-theme",
-      "reason": "no commit in catalog"
-    },
-    {
       "repo": "Jannik99/pebble-theme",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "soonup/flatwhite-glass",
       "reason": "no commit in catalog"
     }
   ]
