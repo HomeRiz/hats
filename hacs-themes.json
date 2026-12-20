@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:13:24.518Z",
+  "generatedAt": "2026-12-20T09:23:09.817Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -310,8 +310,8 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 522,
-      "pushed_at": "2026-12-11T01:43:06Z",
+      "stars": 523,
+      "pushed_at": "2026-12-19T23:33:05Z",
       "files": [
         {
           "path": "themes/catppuccin.yaml",
@@ -1131,7 +1131,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 0,
-      "pushed_at": "2026-12-13T18:51:04Z",
+      "pushed_at": "2026-12-19T16:56:15Z",
       "files": [
         {
           "path": "themes/ji-engineering.yaml",
@@ -1143,9 +1143,14 @@
             "JI Copper",
             "JI Nord",
             "JI Terminal",
+            "JI Polish",
+            "JI Tatra",
+            "JI Mazury",
+            "JI High-Vis",
             "JI Khaki Field",
             "JI Liquid HUD",
-            "JI Instrument"
+            "JI Instrument",
+            "JI Baltic Ops"
           ]
         }
       ]
@@ -1814,7 +1819,7 @@
       "default_branch": "main",
       "license": null,
       "stars": 5,
-      "pushed_at": "2026-08-09T15:11:45Z",
+      "pushed_at": "2026-12-19T20:02:04Z",
       "files": [
         {
           "path": "themes/blocky.yaml",
@@ -2174,8 +2179,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 625,
-      "pushed_at": "2026-12-19T00:10:52Z",
+      "stars": 626,
+      "pushed_at": "2026-12-19T23:46:48Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2328,7 +2333,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1115,
+      "stars": 1116,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
