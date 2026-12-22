@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T10:34:48.587Z",
+  "generatedAt": "2026-12-22T10:14:01.587Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -310,7 +310,7 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 523,
+      "stars": 524,
       "pushed_at": "2026-12-19T23:33:05Z",
       "files": [
         {
@@ -455,7 +455,7 @@
       "full_name": "CPetrevski/ha-nerv-magi-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 5,
+      "stars": 6,
       "pushed_at": "2026-11-12T02:38:11Z",
       "files": [
         {
@@ -1986,7 +1986,7 @@
       "full_name": "Robote7701/console-crt-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 3,
+      "stars": 4,
       "pushed_at": "2026-12-01T09:30:45Z",
       "files": [
         {
@@ -2180,7 +2180,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 626,
-      "pushed_at": "2026-12-21T00:16:41Z",
+      "pushed_at": "2026-12-22T02:35:19Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2220,7 +2220,7 @@
       "full_name": "TilmanGriesel/graphite",
       "default_branch": "113-all-versions-after-252-break-mushroom-title-card-font-size",
       "license": "MIT",
-      "stars": 483,
+      "stars": 484,
       "pushed_at": "2026-06-08T19:35:46Z",
       "files": [
         {
@@ -2333,7 +2333,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1116,
+      "stars": 1117,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
