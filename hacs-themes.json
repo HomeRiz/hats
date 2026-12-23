@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:14:01.587Z",
+  "generatedAt": "2026-12-23T09:59:28.012Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -1082,6 +1082,25 @@
       ]
     },
     {
+      "full_name": "Jannik99/pebble-theme",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 0,
+      "pushed_at": "2026-12-14T16:17:01Z",
+      "files": [
+        {
+          "path": "themes/pebble.yaml",
+          "themes": [
+            "Pebble",
+            "Pebble Lite",
+            "Pebble TV",
+            "Glas",
+            "Glas Lite"
+          ]
+        }
+      ]
+    },
+    {
       "full_name": "jbsky/ha-glass-dashboard",
       "default_branch": "main",
       "license": "MIT",
@@ -1841,7 +1860,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 4,
-      "pushed_at": "2026-12-19T01:12:56Z",
+      "pushed_at": "2026-12-23T02:09:06Z",
       "files": [
         {
           "path": "themes/very_dark_black_ha_theme.yaml",
@@ -2180,7 +2199,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 626,
-      "pushed_at": "2026-12-22T02:35:19Z",
+      "pushed_at": "2026-12-23T01:08:22Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2217,10 +2236,44 @@
       ]
     },
     {
+      "full_name": "Thoky81/ha-themes",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 1,
+      "pushed_at": "2026-12-14T15:26:26Z",
+      "files": [
+        {
+          "path": "themes/ember.yaml",
+          "themes": [
+            "Ember",
+            "Ember - Teal",
+            "Ember - Blue",
+            "Ember - Purple",
+            "Ember - Green",
+            "Ember - Red",
+            "Ember Glass",
+            "Ember Glass - Teal",
+            "Ember Glass - Blue",
+            "Ember Glass - Purple",
+            "Ember Glass - Green",
+            "Ember Glass - Red",
+            "Midnight Amber",
+            "Midnight - Teal",
+            "Midnight - Blue",
+            "Midnight - Purple",
+            "Midnight - Green",
+            "Midnight - Red",
+            "Ember Photo",
+            "Ember Photo Light"
+          ]
+        }
+      ]
+    },
+    {
       "full_name": "TilmanGriesel/graphite",
       "default_branch": "113-all-versions-after-252-break-mushroom-title-card-font-size",
       "license": "MIT",
-      "stars": 484,
+      "stars": 485,
       "pushed_at": "2026-06-08T19:35:46Z",
       "files": [
         {
@@ -2333,7 +2386,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1117,
+      "stars": 1118,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2510,14 +2563,6 @@
     {
       "repo": "silasmariusz/Bubble_Theme_2026",
       "reason": "no valid theme files"
-    },
-    {
-      "repo": "Thoky81/ha-themes",
-      "reason": "no commit in catalog"
-    },
-    {
-      "repo": "Jannik99/pebble-theme",
-      "reason": "no commit in catalog"
     },
     {
       "repo": "soonup/flatwhite-glass",
