@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T10:32:48.862Z",
+  "generatedAt": "2026-12-26T09:58:54.196Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -310,7 +310,7 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 525,
+      "stars": 526,
       "pushed_at": "2026-12-19T23:33:05Z",
       "files": [
         {
@@ -1208,7 +1208,7 @@
       "full_name": "JuanMTech/google-theme",
       "default_branch": "main",
       "license": null,
-      "stars": 153,
+      "stars": 154,
       "pushed_at": "2024-01-23T15:01:38Z",
       "files": [
         {
@@ -1253,7 +1253,7 @@
       "full_name": "JuanMTech/ios-theme",
       "default_branch": "main",
       "license": null,
-      "stars": 43,
+      "stars": 44,
       "pushed_at": "2023-01-13T19:19:48Z",
       "files": [
         {
@@ -1268,7 +1268,7 @@
       "full_name": "JuanMTech/macOS-Theme",
       "default_branch": "master",
       "license": null,
-      "stars": 97,
+      "stars": 98,
       "pushed_at": "2023-01-13T19:20:50Z",
       "files": [
         {
@@ -1389,8 +1389,8 @@
       "full_name": "Madelena/Metrology-for-Hass",
       "default_branch": "main",
       "license": "GPL-3.0",
-      "stars": 693,
-      "pushed_at": "2026-12-25T10:28:22Z",
+      "stars": 695,
+      "pushed_at": "2026-12-26T01:09:32Z",
       "files": [
         {
           "path": "themes/metro.yaml",
@@ -1700,7 +1700,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 497,
+      "stars": 498,
       "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
@@ -1715,7 +1715,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 461,
+      "stars": 462,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -2128,7 +2128,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 31,
-      "pushed_at": "2026-12-24T20:32:50Z",
+      "pushed_at": "2026-12-25T11:51:42Z",
       "files": [
         {
           "path": "themes/liquid_glass.yaml",
@@ -2199,7 +2199,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 631,
-      "pushed_at": "2026-12-25T01:09:14Z",
+      "pushed_at": "2026-12-26T00:58:43Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
