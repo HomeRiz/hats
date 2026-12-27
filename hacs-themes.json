@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T09:58:54.196Z",
+  "generatedAt": "2026-12-27T10:16:33.742Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -193,7 +193,7 @@
       "full_name": "basnijholt/lovelace-ios-dark-mode-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 493,
+      "stars": 494,
       "pushed_at": "2022-11-03T15:53:32Z",
       "files": [
         {
@@ -223,7 +223,7 @@
       "full_name": "basnijholt/lovelace-ios-themes",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 896,
+      "stars": 897,
       "pushed_at": "2026-07-21T05:47:07Z",
       "files": [
         {
@@ -265,7 +265,7 @@
       "full_name": "bbbenji/synthwave-hass",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 208,
+      "stars": 209,
       "pushed_at": "2026-12-16T08:27:57Z",
       "files": [
         {
@@ -1149,7 +1149,7 @@
       "full_name": "jrx-code/ji-ha-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-12-19T16:56:15Z",
       "files": [
         {
@@ -1700,7 +1700,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 498,
+      "stars": 499,
       "pushed_at": "2026-12-02T02:54:48Z",
       "files": [
         {
@@ -1715,7 +1715,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 462,
+      "stars": 463,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -1810,7 +1810,7 @@
       "full_name": "piitaya/lovelace-mushroom-themes",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 313,
+      "stars": 314,
       "pushed_at": "2025-09-26T14:14:39Z",
       "files": [
         {
@@ -1860,7 +1860,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 4,
-      "pushed_at": "2026-12-25T00:37:42Z",
+      "pushed_at": "2026-12-26T15:10:09Z",
       "files": [
         {
           "path": "themes/very_dark_black_ha_theme.yaml",
@@ -2005,7 +2005,7 @@
       "full_name": "Robote7701/console-crt-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 4,
+      "stars": 5,
       "pushed_at": "2026-12-01T09:30:45Z",
       "files": [
         {
@@ -2094,6 +2094,21 @@
       ]
     },
     {
+      "full_name": "soonup/flatwhite-glass",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 0,
+      "pushed_at": "2026-12-18T05:46:19Z",
+      "files": [
+        {
+          "path": "themes/flatwhite_glass.yaml",
+          "themes": [
+            "Flatwhite Glass"
+          ]
+        }
+      ]
+    },
+    {
       "full_name": "Stormrage-DJ/ha_theme_star_wars_dark",
       "default_branch": "main",
       "license": null,
@@ -2128,7 +2143,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 31,
-      "pushed_at": "2026-12-25T11:51:42Z",
+      "pushed_at": "2026-12-26T16:42:32Z",
       "files": [
         {
           "path": "themes/liquid_glass.yaml",
@@ -2163,7 +2178,7 @@
       "full_name": "tb1337/home-assistant-opal-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1,
+      "stars": 2,
       "pushed_at": "2026-12-24T00:46:21Z",
       "files": [
         {
@@ -2198,8 +2213,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 631,
-      "pushed_at": "2026-12-26T00:58:43Z",
+      "stars": 633,
+      "pushed_at": "2026-12-27T00:26:20Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2273,7 +2288,7 @@
       "full_name": "TilmanGriesel/graphite",
       "default_branch": "113-all-versions-after-252-break-mushroom-title-card-font-size",
       "license": "MIT",
-      "stars": 485,
+      "stars": 486,
       "pushed_at": "2026-06-08T19:35:46Z",
       "files": [
         {
@@ -2563,10 +2578,6 @@
     {
       "repo": "silasmariusz/Bubble_Theme_2026",
       "reason": "no valid theme files"
-    },
-    {
-      "repo": "soonup/flatwhite-glass",
-      "reason": "no commit in catalog"
     }
   ]
 }
