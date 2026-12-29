@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T11:30:00.832Z",
+  "generatedAt": "2026-12-29T10:58:21.208Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -296,7 +296,7 @@
       "default_branch": "main",
       "license": "GPL-3.0",
       "stars": 1,
-      "pushed_at": "2026-12-28T01:22:42Z",
+      "pushed_at": "2026-12-28T20:45:30Z",
       "files": [
         {
           "path": "themes/sabino.yaml",
@@ -312,7 +312,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 527,
-      "pushed_at": "2026-12-19T23:33:05Z",
+      "pushed_at": "2026-12-28T20:51:34Z",
       "files": [
         {
           "path": "themes/catppuccin.yaml",
@@ -767,7 +767,7 @@
       "full_name": "home-assistant-community-themes/amoled",
       "default_branch": "master",
       "license": null,
-      "stars": 34,
+      "stars": 33,
       "pushed_at": "2024-04-26T07:50:09Z",
       "files": [
         {
@@ -1390,8 +1390,8 @@
       "full_name": "Madelena/Metrology-for-Hass",
       "default_branch": "main",
       "license": "GPL-3.0",
-      "stars": 695,
-      "pushed_at": "2026-12-26T01:09:32Z",
+      "stars": 694,
+      "pushed_at": "2026-12-28T13:58:47Z",
       "files": [
         {
           "path": "themes/metro.yaml",
@@ -1703,7 +1703,7 @@
       "default_branch": "main",
       "license": "Apache-2.0",
       "stars": 499,
-      "pushed_at": "2026-12-02T02:54:48Z",
+      "pushed_at": "2026-12-29T04:53:15Z",
       "files": [
         {
           "path": "themes/material_you.yaml",
@@ -2200,7 +2200,7 @@
       "full_name": "tgcowell/waves",
       "default_branch": "master",
       "license": null,
-      "stars": 110,
+      "stars": 111,
       "pushed_at": "2023-03-26T08:21:03Z",
       "files": [
         {
@@ -2216,7 +2216,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 633,
-      "pushed_at": "2026-12-28T00:45:24Z",
+      "pushed_at": "2026-12-29T03:31:13Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2290,7 +2290,7 @@
       "full_name": "TilmanGriesel/graphite",
       "default_branch": "113-all-versions-after-252-break-mushroom-title-card-font-size",
       "license": "MIT",
-      "stars": 488,
+      "stars": 489,
       "pushed_at": "2026-06-08T19:35:46Z",
       "files": [
         {
@@ -2580,6 +2580,14 @@
     {
       "repo": "silasmariusz/Bubble_Theme_2026",
       "reason": "no valid theme files"
+    },
+    {
+      "repo": "darenshaw/ha-clearview-themes",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "decibel95/liquid-mist",
+      "reason": "no commit in catalog"
     }
   ]
 }
