@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T10:58:21.208Z",
+  "generatedAt": "2026-12-30T10:45:27.761Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -296,7 +296,7 @@
       "default_branch": "main",
       "license": "GPL-3.0",
       "stars": 1,
-      "pushed_at": "2026-12-28T20:45:30Z",
+      "pushed_at": "2026-12-29T15:33:28Z",
       "files": [
         {
           "path": "themes/sabino.yaml",
@@ -311,7 +311,7 @@
       "full_name": "catppuccin/home-assistant",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 527,
+      "stars": 529,
       "pushed_at": "2026-12-28T20:51:34Z",
       "files": [
         {
@@ -768,7 +768,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 33,
-      "pushed_at": "2024-04-26T07:50:09Z",
+      "pushed_at": "2026-12-30T02:17:07Z",
       "files": [
         {
           "path": "themes/amoled.yaml",
@@ -783,7 +783,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 4,
-      "pushed_at": "2024-02-19T09:54:24Z",
+      "pushed_at": "2026-12-30T02:16:56Z",
       "files": [
         {
           "path": "themes/aqua_fiesta.yaml",
@@ -798,7 +798,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 10,
-      "pushed_at": "2024-02-16T11:09:26Z",
+      "pushed_at": "2026-12-30T02:16:49Z",
       "files": [
         {
           "path": "themes/blackened.yaml",
@@ -813,7 +813,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 8,
-      "pushed_at": "2024-05-14T07:03:49Z",
+      "pushed_at": "2026-12-30T02:06:24Z",
       "files": [
         {
           "path": "themes/blue_night.yaml",
@@ -828,7 +828,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 1,
-      "pushed_at": "2023-03-27T23:57:09Z",
+      "pushed_at": "2026-12-30T02:16:39Z",
       "files": [
         {
           "path": "themes/christmas.yaml",
@@ -843,7 +843,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 4,
-      "pushed_at": "2023-03-27T21:57:12Z",
+      "pushed_at": "2026-12-30T02:16:32Z",
       "files": [
         {
           "path": "themes/dark_mint.yaml",
@@ -858,7 +858,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 12,
-      "pushed_at": "2023-03-22T19:58:15Z",
+      "pushed_at": "2026-12-30T02:16:22Z",
       "files": [
         {
           "path": "themes/dark_orange.yaml",
@@ -873,7 +873,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 4,
-      "pushed_at": "2024-02-19T10:56:21Z",
+      "pushed_at": "2026-12-30T02:16:14Z",
       "files": [
         {
           "path": "themes/grey_night.yaml",
@@ -888,7 +888,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 3,
-      "pushed_at": "2023-03-27T19:57:15Z",
+      "pushed_at": "2026-12-30T02:16:06Z",
       "files": [
         {
           "path": "themes/halloween.yaml",
@@ -903,7 +903,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 2,
-      "pushed_at": "2023-03-27T02:57:14Z",
+      "pushed_at": "2026-12-30T02:15:58Z",
       "files": [
         {
           "path": "themes/material_dark_green.yaml",
@@ -918,7 +918,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 4,
-      "pushed_at": "2023-03-27T19:57:38Z",
+      "pushed_at": "2026-12-30T02:15:46Z",
       "files": [
         {
           "path": "themes/material_dark_pink.yaml",
@@ -933,7 +933,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 4,
-      "pushed_at": "2023-03-22T23:57:27Z",
+      "pushed_at": "2026-12-30T02:15:38Z",
       "files": [
         {
           "path": "themes/material_dark_red.yaml",
@@ -948,7 +948,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 55,
-      "pushed_at": "2026-06-19T21:30:40Z",
+      "pushed_at": "2026-12-30T01:56:57Z",
       "files": [
         {
           "path": "themes/midnight.yaml",
@@ -963,7 +963,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 6,
-      "pushed_at": "2023-03-27T22:57:02Z",
+      "pushed_at": "2026-12-30T02:15:25Z",
       "files": [
         {
           "path": "themes/midnight_blue.yaml",
@@ -978,7 +978,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 14,
-      "pushed_at": "2023-04-03T13:58:06Z",
+      "pushed_at": "2026-12-30T02:14:42Z",
       "files": [
         {
           "path": "themes/nord.yaml",
@@ -993,7 +993,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 4,
-      "pushed_at": "2023-03-27T02:57:14Z",
+      "pushed_at": "2026-12-30T02:13:55Z",
       "files": [
         {
           "path": "themes/solarized_light.yaml",
@@ -1008,7 +1008,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 2,
-      "pushed_at": "2024-02-19T08:32:24Z",
+      "pushed_at": "2026-12-30T02:14:11Z",
       "files": [
         {
           "path": "themes/stell_blue_with_colors.yaml",
@@ -1023,7 +1023,7 @@
       "default_branch": "master",
       "license": null,
       "stars": 1,
-      "pushed_at": "2023-04-03T14:07:08Z",
+      "pushed_at": "2026-12-30T02:13:37Z",
       "files": [
         {
           "path": "themes/teal.yaml",
@@ -1038,7 +1038,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 5,
-      "pushed_at": "2022-06-17T14:41:05Z",
+      "pushed_at": "2026-12-30T02:13:13Z",
       "files": [
         {
           "path": "themes/vaporwave-pink.yaml",
@@ -1703,7 +1703,7 @@
       "default_branch": "main",
       "license": "Apache-2.0",
       "stars": 499,
-      "pushed_at": "2026-12-29T04:53:15Z",
+      "pushed_at": "2026-12-29T21:25:03Z",
       "files": [
         {
           "path": "themes/material_you.yaml",
@@ -1774,6 +1774,25 @@
           "themes": [
             "Your Name. - Kataware-doki",
             "Your Name. - Tiamat"
+          ]
+        }
+      ]
+    },
+    {
+      "full_name": "NoKiBaNL/lcars-federation-home-assistant-theme",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 0,
+      "pushed_at": "2026-12-29T18:55:52Z",
+      "files": [
+        {
+          "path": "themes/enterprise-1701.yaml",
+          "themes": [
+            "Enterprise 1701-D",
+            "Enterprise 1701-E Nemesis",
+            "Enterprise 1701-E",
+            "Titan 80102",
+            "Voyager 74656"
           ]
         }
       ]
@@ -1862,7 +1881,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 4,
-      "pushed_at": "2026-12-28T02:02:29Z",
+      "pushed_at": "2026-12-29T22:18:15Z",
       "files": [
         {
           "path": "themes/very_dark_black_ha_theme.yaml",
@@ -2054,7 +2073,7 @@
       "default_branch": "main",
       "license": "GPL-3.0",
       "stars": 5,
-      "pushed_at": "2026-11-12T19:07:31Z",
+      "pushed_at": "2026-12-29T19:23:35Z",
       "files": [
         {
           "path": "themes/macos_system7.yaml",
@@ -2145,7 +2164,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 31,
-      "pushed_at": "2026-12-28T05:12:31Z",
+      "pushed_at": "2026-12-29T12:55:54Z",
       "files": [
         {
           "path": "themes/liquid_glass.yaml",
@@ -2216,7 +2235,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 633,
-      "pushed_at": "2026-12-29T03:31:13Z",
+      "pushed_at": "2026-12-30T01:47:41Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2403,7 +2422,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1119,
+      "stars": 1118,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2582,11 +2601,43 @@
       "reason": "no valid theme files"
     },
     {
+      "repo": "ArrowSK/matrix-operator-theme",
+      "reason": "no commit in catalog"
+    },
+    {
       "repo": "darenshaw/ha-clearview-themes",
       "reason": "no commit in catalog"
     },
     {
       "repo": "decibel95/liquid-mist",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "ArrowSK/ha-starship",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "LufakoHA/nachtglas",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "kainsamara/ha-theme-nier-yorha",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "hybridtech-br/TENET-Theme",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "Mrtnvw/elstar-theme",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "Joeyschrama/biscayne",
+      "reason": "no commit in catalog"
+    },
+    {
+      "repo": "SkyTyphon/boreal-glass-theme",
       "reason": "no commit in catalog"
     }
   ]
