@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T10:45:27.761Z",
+  "generatedAt": "2026-12-31T10:55:32.903Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -223,7 +223,7 @@
       "full_name": "basnijholt/lovelace-ios-themes",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 897,
+      "stars": 898,
       "pushed_at": "2026-07-21T05:47:07Z",
       "files": [
         {
@@ -527,9 +527,9 @@
     {
       "full_name": "dougbaptista/ha_tema_futurista",
       "default_branch": "main",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "stars": 3,
-      "pushed_at": "2026-11-08T10:59:01Z",
+      "pushed_at": "2026-12-31T10:04:52Z",
       "files": [
         {
           "path": "themes/doug-futurista.yaml",
@@ -1059,6 +1059,21 @@
           "path": "themes/uglychristmas.yaml",
           "themes": [
             "uglychristmas"
+          ]
+        }
+      ]
+    },
+    {
+      "full_name": "hybridtech-br/TENET-Theme",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 0,
+      "pushed_at": "2026-12-30T14:18:28Z",
+      "files": [
+        {
+          "path": "themes/tenet.yaml",
+          "themes": [
+            "TENET"
           ]
         }
       ]
@@ -1783,7 +1798,7 @@
       "default_branch": "main",
       "license": "MIT",
       "stars": 0,
-      "pushed_at": "2026-12-29T18:55:52Z",
+      "pushed_at": "2026-12-30T23:05:50Z",
       "files": [
         {
           "path": "themes/enterprise-1701.yaml",
@@ -1880,7 +1895,7 @@
       "full_name": "PlayFaster/very-dark-black-ha-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 4,
+      "stars": 5,
       "pushed_at": "2026-12-29T22:18:15Z",
       "files": [
         {
@@ -2163,7 +2178,7 @@
       "full_name": "studio-prisma/homeassistant-theme-liquid-glass",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 31,
+      "stars": 32,
       "pushed_at": "2026-12-29T12:55:54Z",
       "files": [
         {
@@ -2235,7 +2250,7 @@
       "default_branch": "master",
       "license": "MIT",
       "stars": 633,
-      "pushed_at": "2026-12-30T01:47:41Z",
+      "pushed_at": "2026-12-31T01:33:34Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2422,7 +2437,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1118,
+      "stars": 1119,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2622,10 +2637,6 @@
     },
     {
       "repo": "kainsamara/ha-theme-nier-yorha",
-      "reason": "no commit in catalog"
-    },
-    {
-      "repo": "hybridtech-br/TENET-Theme",
       "reason": "no commit in catalog"
     },
     {
