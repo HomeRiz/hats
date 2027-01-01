@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T10:55:32.903Z",
+  "generatedAt": "2027-01-01T11:04:41.784Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -1717,7 +1717,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 499,
+      "stars": 500,
       "pushed_at": "2026-12-29T21:25:03Z",
       "files": [
         {
@@ -1732,7 +1732,7 @@
       "full_name": "Nezz/homeassistant-visionos-theme",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 464,
+      "stars": 465,
       "pushed_at": "2026-09-28T17:18:02Z",
       "files": [
         {
@@ -2249,8 +2249,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 633,
-      "pushed_at": "2026-12-31T01:33:34Z",
+      "stars": 634,
+      "pushed_at": "2027-01-01T01:49:03Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2324,7 +2324,7 @@
       "full_name": "TilmanGriesel/graphite",
       "default_branch": "113-all-versions-after-252-break-mushroom-title-card-font-size",
       "license": "MIT",
-      "stars": 489,
+      "stars": 490,
       "pushed_at": "2026-06-08T19:35:46Z",
       "files": [
         {
