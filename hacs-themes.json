@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T11:04:41.784Z",
+  "generatedAt": "2027-01-02T10:23:36.868Z",
   "source": "https://data-v2.hacs.xyz/theme/data.json",
   "themes": [
     {
@@ -529,12 +529,13 @@
       "default_branch": "main",
       "license": "Apache-2.0",
       "stars": 3,
-      "pushed_at": "2026-12-31T10:04:52Z",
+      "pushed_at": "2027-01-01T19:18:15Z",
       "files": [
         {
           "path": "themes/doug-futurista.yaml",
           "themes": [
-            "Doug Futurista"
+            "Doug Futurista",
+            "Doug Neon"
           ]
         }
       ]
@@ -1132,6 +1133,32 @@
       ]
     },
     {
+      "full_name": "Joeyschrama/biscayne",
+      "default_branch": "main",
+      "license": "MIT",
+      "stars": 2,
+      "pushed_at": "2027-01-02T07:42:16Z",
+      "files": [
+        {
+          "path": "themes/biscayne.yaml",
+          "themes": [
+            "Biscayne Midnight",
+            "Biscayne Ocean Drive",
+            "Biscayne Blackout",
+            "Biscayne After Dark",
+            "Biscayne Arcade",
+            "Biscayne Turbo",
+            "Biscayne Rewind",
+            "Biscayne South Beach",
+            "Biscayne Gelato",
+            "Biscayne Pier",
+            "Biscayne Liftoff",
+            "Biscayne Poolside"
+          ]
+        }
+      ]
+    },
+    {
       "full_name": "JOHLC/transparentblue",
       "default_branch": "main",
       "license": "MIT",
@@ -1717,7 +1744,7 @@
       "full_name": "Nerwyn/material-you-theme",
       "default_branch": "main",
       "license": "Apache-2.0",
-      "stars": 500,
+      "stars": 501,
       "pushed_at": "2026-12-29T21:25:03Z",
       "files": [
         {
@@ -2249,8 +2276,8 @@
       "full_name": "th3jesta/ha-lcars",
       "default_branch": "master",
       "license": "MIT",
-      "stars": 634,
-      "pushed_at": "2027-01-01T01:49:03Z",
+      "stars": 635,
+      "pushed_at": "2027-01-02T01:51:25Z",
       "files": [
         {
           "path": "themes/lcars.yaml",
@@ -2437,7 +2464,7 @@
       "full_name": "wessamlauf/homeassistant-frosted-glass-themes",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 1119,
+      "stars": 1121,
       "pushed_at": "2026-10-04T10:52:34Z",
       "files": [
         {
@@ -2529,7 +2556,7 @@
       "full_name": "wsclx/clear-sky-theme",
       "default_branch": "main",
       "license": "MIT",
-      "stars": 2,
+      "stars": 3,
       "pushed_at": "2026-11-25T19:11:06Z",
       "files": [
         {
@@ -2644,11 +2671,11 @@
       "reason": "no commit in catalog"
     },
     {
-      "repo": "Joeyschrama/biscayne",
+      "repo": "SkyTyphon/boreal-glass-theme",
       "reason": "no commit in catalog"
     },
     {
-      "repo": "SkyTyphon/boreal-glass-theme",
+      "repo": "V-Plum/ha-mozok-theme",
       "reason": "no commit in catalog"
     }
   ]
